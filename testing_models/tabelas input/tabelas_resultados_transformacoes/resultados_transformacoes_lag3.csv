@@ -1,0 +1,89 @@
+variavel,transformacao,correlacao,correlacao_abs
+IBC-BR Sazonal,original,-0.023583274622513656,0.023583274622513656
+IBC-BR Sazonal,diff,0.1635549670075848,0.1635549670075848
+IBC-BR Sazonal,diff_2,0.03987364883937244,0.03987364883937244
+IBC-BR Sazonal,log,-0.022806710043655157,0.022806710043655157
+IBC-BR Sazonal,diff_log,0.16912560928012216,0.16912560928012216
+IBC-BR Sazonal,diff_2_log,0.039147583023597596,0.039147583023597596
+IBC-BR Sazonal,diff_3_log,-0.07378168903730685,0.07378168903730685
+IBC-BR Sazonal,pct_change_diff,0.038423923162022394,0.038423923162022394
+Consumo de Energia Elétrica Comercial,original,-0.10788499139669402,0.10788499139669402
+Consumo de Energia Elétrica Comercial,diff,0.34837678521189114,0.34837678521189114
+Consumo de Energia Elétrica Comercial,diff_2,0.19441967050807177,0.19441967050807177
+Consumo de Energia Elétrica Comercial,log,-0.11705258020730078,0.11705258020730078
+Consumo de Energia Elétrica Comercial,diff_log,0.34919728274986317,0.34919728274986317
+Consumo de Energia Elétrica Comercial,diff_2_log,0.20149894514885267,0.20149894514885267
+Consumo de Energia Elétrica Comercial,diff_3_log,-0.0316620803768836,0.0316620803768836
+Consumo de Energia Elétrica Comercial,pct_change_diff,0.20148442548916684,0.20148442548916684
+Consumo de Energia Elétrica Residencial,original,0.002765075055033407,0.002765075055033407
+Consumo de Energia Elétrica Residencial,diff,0.2515802063236777,0.2515802063236777
+Consumo de Energia Elétrica Residencial,diff_2,0.07303666080947169,0.07303666080947169
+Consumo de Energia Elétrica Residencial,log,0.011564955662709151,0.011564955662709151
+Consumo de Energia Elétrica Residencial,diff_log,0.2597488800912285,0.2597488800912285
+Consumo de Energia Elétrica Residencial,diff_2_log,0.07196899396380721,0.07196899396380721
+Consumo de Energia Elétrica Residencial,diff_3_log,-0.02759360491520059,0.02759360491520059
+Consumo de Energia Elétrica Residencial,pct_change_diff,0.07481648585234243,0.07481648585234243
+Consumo de Energia Elétrica Industrial,original,-0.020092311710901818,0.020092311710901818
+Consumo de Energia Elétrica Industrial,diff,0.08089063754097323,0.08089063754097323
+Consumo de Energia Elétrica Industrial,diff_2,0.08042119934927043,0.08042119934927043
+Consumo de Energia Elétrica Industrial,log,-0.02315432255376742,0.02315432255376742
+Consumo de Energia Elétrica Industrial,diff_log,0.08897049440980317,0.08897049440980317
+Consumo de Energia Elétrica Industrial,diff_2_log,0.08122239760214679,0.08122239760214679
+Consumo de Energia Elétrica Industrial,diff_3_log,0.0330342764675609,0.0330342764675609
+Consumo de Energia Elétrica Industrial,pct_change_diff,0.08062238052381997,0.08062238052381997
+Consumo de Energia Elétrica Total,original,-0.021281113741855536,0.021281113741855536
+Consumo de Energia Elétrica Total,diff,0.29175960565714976,0.29175960565714976
+Consumo de Energia Elétrica Total,diff_2,0.1316029758380937,0.1316029758380937
+Consumo de Energia Elétrica Total,log,-0.019729328268197385,0.019729328268197385
+Consumo de Energia Elétrica Total,diff_log,0.30108621820699416,0.30108621820699416
+Consumo de Energia Elétrica Total,diff_2_log,0.1347619373631192,0.1347619373631192
+Consumo de Energia Elétrica Total,diff_3_log,-0.004626197702154111,0.004626197702154111
+Consumo de Energia Elétrica Total,pct_change_diff,0.1347712566373233,0.1347712566373233
+Fecomercio Confiança do Consumidor,original,-0.15254821656266077,0.15254821656266077
+Fecomercio Confiança do Consumidor,diff,0.10390771268826444,0.10390771268826444
+Fecomercio Confiança do Consumidor,diff_2,0.014856670278335758,0.014856670278335758
+Fecomercio Confiança do Consumidor,log,-0.1612841881824855,0.1612841881824855
+Fecomercio Confiança do Consumidor,diff_log,0.10176221799577086,0.10176221799577086
+Fecomercio Confiança do Consumidor,diff_2_log,0.027427927913502823,0.027427927913502823
+Fecomercio Confiança do Consumidor,diff_3_log,-0.04260296927314168,0.04260296927314168
+Fecomercio Confiança do Consumidor,pct_change_diff,0.022666491718203882,0.022666491718203882
+Fecomercio Índice de Condições Econômicas Atuais,original,-0.06878027330556977,0.06878027330556977
+Fecomercio Índice de Condições Econômicas Atuais,diff,0.05580222642742171,0.05580222642742171
+Fecomercio Índice de Condições Econômicas Atuais,diff_2,0.05700903837200025,0.05700903837200025
+Fecomercio Índice de Condições Econômicas Atuais,log,-0.08526220386897272,0.08526220386897272
+Fecomercio Índice de Condições Econômicas Atuais,diff_log,0.030391393993202936,0.030391393993202936
+Fecomercio Índice de Condições Econômicas Atuais,diff_2_log,0.07072427416384301,0.07072427416384301
+Fecomercio Índice de Condições Econômicas Atuais,diff_3_log,-0.012053707445888937,0.012053707445888937
+Fecomercio Índice de Condições Econômicas Atuais,pct_change_diff,0.05606889309642365,0.05606889309642365
+Fecomercio Índice de Expectativas Futuras,original,-0.1716774690031625,0.1716774690031625
+Fecomercio Índice de Expectativas Futuras,diff,0.11541193658487074,0.11541193658487074
+Fecomercio Índice de Expectativas Futuras,diff_2,-0.023952035619684533,0.023952035619684533
+Fecomercio Índice de Expectativas Futuras,log,-0.1706942430757885,0.1706942430757885
+Fecomercio Índice de Expectativas Futuras,diff_log,0.12410388186337998,0.12410388186337998
+Fecomercio Índice de Expectativas Futuras,diff_2_log,-0.01863381334531155,0.01863381334531155
+Fecomercio Índice de Expectativas Futuras,diff_3_log,-0.04929134249782423,0.04929134249782423
+Fecomercio Índice de Expectativas Futuras,pct_change_diff,-0.01848972050110986,0.01848972050110986
+Household Debt to Income,original,0.055046566617951,0.055046566617951
+Household Debt to Income,diff,0.09015341734340478,0.09015341734340478
+Household Debt to Income,diff_2,-0.037720722364304245,0.037720722364304245
+Household Debt to Income,log,0.06262990743530611,0.06262990743530611
+Household Debt to Income,diff_log,0.0786846899872209,0.0786846899872209
+Household Debt to Income,diff_2_log,-0.03556069954150476,0.03556069954150476
+Household Debt to Income,diff_3_log,-0.04363908953119905,0.04363908953119905
+Household Debt to Income,pct_change_diff,-0.03696615645717425,0.03696615645717425
+Household Debt without Mortgage,original,0.07484682653199907,0.07484682653199907
+Household Debt without Mortgage,diff,0.09626980735589445,0.09626980735589445
+Household Debt without Mortgage,diff_2,0.013758864372131705,0.013758864372131705
+Household Debt without Mortgage,log,0.08895416819786596,0.08895416819786596
+Household Debt without Mortgage,diff_log,0.08023205904109297,0.08023205904109297
+Household Debt without Mortgage,diff_2_log,0.01697064585262895,0.01697064585262895
+Household Debt without Mortgage,diff_3_log,-0.007052358981140198,0.007052358981140198
+Household Debt without Mortgage,pct_change_diff,0.01508245932971552,0.01508245932971552
+Índice de Taxa de Câmbio Efetiva Real (IPCA),original,0.31784198069517183,0.31784198069517183
+Índice de Taxa de Câmbio Efetiva Real (IPCA),diff,0.05318634375726429,0.05318634375726429
+Índice de Taxa de Câmbio Efetiva Real (IPCA),diff_2,-0.10058127413762798,0.10058127413762798
+Índice de Taxa de Câmbio Efetiva Real (IPCA),log,0.31166261746508567,0.31166261746508567
+Índice de Taxa de Câmbio Efetiva Real (IPCA),diff_log,0.06134815392138039,0.06134815392138039
+Índice de Taxa de Câmbio Efetiva Real (IPCA),diff_2_log,-0.10185217640019065,0.10185217640019065
+Índice de Taxa de Câmbio Efetiva Real (IPCA),diff_3_log,-0.08356388304868807,0.08356388304868807
+Índice de Taxa de Câmbio Efetiva Real (IPCA),pct_change_diff,-0.10264503897263162,0.10264503897263162

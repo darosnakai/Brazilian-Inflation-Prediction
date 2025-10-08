@@ -1,0 +1,27 @@
+variavel,transformacao,correlacao,correlacao_abs
+Base Monetária Fim de Período,original,0.08848305029873309,0.08848305029873309
+Bens Exportados (US$ mi),log,-0.16066897020055904,0.16066897020055904
+Bens Importados (US$ mi),diff_2_log,0.0530971105185815,0.0530971105185815
+Duração Média dos Títulos do Governo,diff_3_log,-0.09436373612970911,0.09436373612970911
+Dívida Bruta Governo Metodologia 2007,diff_3_log,0.06987324316959496,0.06987324316959496
+Dívida Bruta Governo Metodologia 2008,diff_3_log,0.04705010024590666,0.04705010024590666
+Dívida Líquida Consolidada % PIB,log,-0.0955253943429954,0.0955253943429954
+Dívida Líquida Governos Estaduais % PIB,diff_log,-0.0773231288466903,0.0773231288466903
+Dívida Líquida Governos Federais % PIB,diff,-0.13909606423449303,0.13909606423449303
+Dívida Líquida Governos Municipais % PIB,original,0.24015625248709788,0.24015625248709788
+Household Gross Disposable National Income,pct_change_diff,-0.14124353625970643,0.14124353625970643
+M1,log,0.08421799959753094,0.08421799959753094
+M2,diff,-0.08620676031128376,0.08620676031128376
+M3,pct_change_diff,-0.10775245588581782,0.10775245588581782
+M4,pct_change_diff,-0.1050793510524848,0.1050793510524848
+Prazo Médio dos Títulos do Governo,log,-0.10530953886564597,0.10530953886564597
+Produção de Autoveículos,diff,0.11750465914146752,0.11750465914146752
+Resultado primário (Fluxo Mensal Corrente) Consolidado,log,-0.17374628140644152,0.17374628140644152
+Saldo Balança Comercial (US$ mi),log,-0.22182313709027926,0.22182313709027926
+Saldo Conta Corrente (US$ mi),original,-0.13893236027156916,0.13893236027156916
+Saldo Operações de Crédito Serviços,diff,0.1448541392086469,0.1448541392086469
+Saldo Operações de Crédito por Atividade Econômica,diff_log,0.23258970956021788,0.23258970956021788
+Saldo do Depósito de Poupança,pct_change_diff,-0.10559904127202949,0.10559904127202949
+Títulos do Governo Total Em Mercado,diff_2,-0.056003823946220437,0.056003823946220437
+Títulos do Governo Total Emitido,diff_3_log,0.06307618106184376,0.06307618106184376
+Venda de Autoveículos,diff_2,0.05868511329070945,0.05868511329070945

@@ -1,0 +1,12 @@
+variavel,transformacao,correlacao,correlacao_abs
+Consumo de Energia Elétrica Comercial,diff_log,0.34919728274986317,0.34919728274986317
+Consumo de Energia Elétrica Industrial,diff_log,0.08897049440980317,0.08897049440980317
+Consumo de Energia Elétrica Residencial,diff_log,0.2597488800912285,0.2597488800912285
+Consumo de Energia Elétrica Total,diff_log,0.30108621820699416,0.30108621820699416
+Fecomercio Confiança do Consumidor,log,-0.1612841881824855,0.1612841881824855
+Fecomercio Índice de Condições Econômicas Atuais,log,-0.08526220386897272,0.08526220386897272
+Fecomercio Índice de Expectativas Futuras,original,-0.1716774690031625,0.1716774690031625
+Household Debt to Income,diff,0.09015341734340478,0.09015341734340478
+Household Debt without Mortgage,diff,0.09626980735589445,0.09626980735589445
+IBC-BR Sazonal,diff_log,0.16912560928012216,0.16912560928012216
+Índice de Taxa de Câmbio Efetiva Real (IPCA),original,0.31784198069517183,0.31784198069517183
