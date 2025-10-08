@@ -2,6 +2,8 @@
 
 This repository contains a complete implementation of machine learning models designed to forecast Brazil’s **IPCA (Broad National Consumer Price Index)** , using economic data from the **Central Bank of Brazil (BCB)** and the **Brazilian Institute of Geography and Statistics (IBGE)**.
 
+The Jupyter Notebook files within this folders were used to have a more didactic approach towards the development of the models, as I was studying how to better develop these models and had to explain my reasoning to my supervisor. We notice that some models were not actually implemented in the 'final file' due to their high error metrics. 
+
 ## 📋 Project Overview
 
 The project implements **four main regularized regression models** for inflation forecasting:
